@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import React from 'react'
+import { Button } from "@/components/ui/button"
 
 export default function Navbar() {
   return (
@@ -15,6 +16,7 @@ export default function Navbar() {
                 <li><Link href="/products">Products</Link></li>
                 <li><Link href="/profile">Profile</Link></li>
             </ul>
+             <Button>Click me</Button>
         </div>
     </nav>
 
